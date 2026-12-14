@@ -20,7 +20,7 @@ When I'm not coding, you'll probably find me hanging out with my dog and three c
   <figure><img src="/images/clue.webp" alt="Clue the cat" loading="lazy" /><figcaption>Clue</figcaption></figure>
   <figure><img src="/images/lady.webp" alt="Lady the dog" loading="lazy" /><figcaption>Lady</figcaption></figure>
   <figure><img src="/images/craterLake.webp" alt="Crater Lake" loading="lazy" /><figcaption>Crater Lake</figcaption></figure>
-  <figure><img src="/images/cruise.webp" alt="Cruise in Hawaii" loading="lazy" /><figcaption>Hawaii</figcaption></figure>
+  <figure><img src="/images/hawaii.webp" alt="Cruise in Hawaii" loading="lazy" /><figcaption>Hawaii</figcaption></figure>
   <figure><img src="/images/denverGroup.webp" alt="Group photo in Denver" loading="lazy" /><figcaption>Denver</figcaption></figure>
   <figure><img src="/images/riverHike.webp" alt="Group photo hiking in the Smoky Mountains" loading="lazy" /><figcaption>Smoky Mountains</figcaption></figure>
 </div>
