@@ -1,0 +1,100 @@
+/* Brand: the purple from the original site (--primary in src/index.css). */
+:root {
+  --vp-c-brand-1: oklch(0.541 0.281 293.009);
+  --vp-c-brand-2: oklch(0.606 0.25 292.717);
+  --vp-c-brand-3: oklch(0.606 0.25 292.717);
+  --vp-c-brand-soft: oklch(0.606 0.25 292.717 / 14%);
+
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(
+    120deg,
+    oklch(0.541 0.281 293.009) 20%,
+    oklch(0.7 0.18 330)
+  );
+  --vp-home-hero-image-background-image: linear-gradient(
+    -45deg,
+    oklch(0.606 0.25 292.717 / 50%) 50%,
+    oklch(0.7 0.18 330 / 50%) 50%
+  );
+  --vp-home-hero-image-filter: blur(56px);
+}
+
+.dark {
+  --vp-c-brand-1: oklch(0.72 0.17 293);
+  --vp-c-brand-2: oklch(0.66 0.2 293);
+  --vp-c-brand-3: oklch(0.541 0.281 293.009);
+}
+
+/* Round profile photo in the home hero. */
+.VPHero .image-src {
+  border-radius: 50%;
+  width: 240px;
+  height: 240px;
+  object-fit: cover;
+}
+@media (min-width: 960px) {
+  .VPHero .image-src {
+    width: 300px;
+    height: 300px;
+  }
+}
+
+/* Tech stack chips: <div class="chips"><span>…</span></div> */
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 16px 0;
+}
+.chips span {
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: var(--vp-c-default-soft);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Photo grids on the About page. */
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 12px;
+  margin: 16px 0;
+}
+.photo-grid img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 16px;
+  transition: transform 0.3s ease;
+}
+.photo-grid figure {
+  margin: 0;
+}
+.photo-grid figure:hover img {
+  transform: scale(1.03) rotate(-1deg);
+}
+.photo-grid figcaption {
+  margin-top: 6px;
+  font-size: 14px;
+  color: var(--vp-c-text-2);
+  text-align: center;
+}
+
+/* Subtle fade-in for page content, standing in for the old Motion effects. */
+@media (prefers-reduced-motion: no-preference) {
+  .VPContent .vp-doc,
+  .VPHome {
+    animation: fade-up 0.6s ease both;
+  }
+}
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
