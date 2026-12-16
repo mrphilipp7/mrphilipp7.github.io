@@ -1,0 +1,1 @@
+use-courier is now headless-upload. This file moved to https://mrphilipp7.github.io/headless-upload/llms.txt
