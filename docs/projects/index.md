@@ -6,7 +6,7 @@ Open-source tools I build and maintain. Each one has its own full documentation 
 
 A TypeScript-first Active Directory client for Node.js: log users in, look up users and groups, and check group membership over LDAP.
 
-## [use-courier](./use-courier)
+## [headless-upload](./headless-upload)
 
 A headless React hook and Vue 3 composable for file uploads with real progress tracking, retries, cancellation, and chunked uploads.
 

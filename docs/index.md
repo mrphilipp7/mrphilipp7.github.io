@@ -23,9 +23,9 @@ features:
     link: /projects/active-directory
     linkText: Learn more
   - icon: 📦
-    title: use-courier
+    title: headless-upload
     details: A headless React hook and Vue 3 composable for file uploads with real progress, retries, cancellation, and chunked uploads.
-    link: /projects/use-courier
+    link: /projects/headless-upload
     linkText: Learn more
   - icon: 📅
     title: DateTime Picker

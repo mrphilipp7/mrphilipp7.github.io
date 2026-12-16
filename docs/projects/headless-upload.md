@@ -1,12 +1,14 @@
-# use-courier
+# headless-upload
 
 A headless React hook and Vue 3 composable for file uploads with real progress tracking, retries, cancellation, and chunked uploads for large files.
 
-[Documentation](https://mrphilipp7.github.io/useCourier/) · [GitHub](https://github.com/mrphilipp7/useCourier) · [npm](https://www.npmjs.com/package/use-courier)
+[Documentation](https://mrphilipp7.github.io/headless-upload/) · [GitHub](https://github.com/mrphilipp7/headless-upload) · [npm](https://www.npmjs.com/package/headless-upload)
+
+Previously published as `use-courier`. See the [migration guide](https://mrphilipp7.github.io/headless-upload/migrating-from-use-courier).
 
 ## Why
 
-`fetch` can't report upload progress. `use-courier` uses `XMLHttpRequest` under the hood to expose real 0–100% progress, wrapped in a small, typed, headless hook you build your own upload UI on.
+`fetch` can't report upload progress. `headless-upload` uses `XMLHttpRequest` under the hood to expose real 0–100% progress, wrapped in a small, typed, headless hook you build your own upload UI on.
 
 - **Real upload progress** per file, as bytes are actually sent
 - **Retries** without asking the user to re-select the file
@@ -17,7 +19,7 @@ A headless React hook and Vue 3 composable for file uploads with real progress t
 ## Install
 
 ```sh
-npm install use-courier
+npm install headless-upload
 ```
 
 ## Usage
@@ -26,10 +28,10 @@ npm install use-courier
 
 ```tsx [React]
 import type { ChangeEvent } from 'react';
-import { useCourier } from 'use-courier';
+import { useUpload } from 'headless-upload';
 
 export function FileUpload() {
-  const { files, addFile } = useCourier({ url: '/api/uploads' });
+  const { files, addFile } = useUpload({ url: '/api/uploads' });
 
   function handleFileChange(event: ChangeEvent<HTMLInputElement>) {
     Array.from(event.target.files ?? []).forEach((file) => void addFile(file));
@@ -50,9 +52,9 @@ export function FileUpload() {
 
 ```vue [Vue]
 <script setup lang="ts">
-import { useCourier } from 'use-courier/vue';
+import { useUpload } from 'headless-upload/vue';
 
-const { files, addFile } = useCourier({ url: '/api/uploads' });
+const { files, addFile } = useUpload({ url: '/api/uploads' });
 
 function handleFileChange(event: Event) {
   const input = event.target as HTMLInputElement;
@@ -70,4 +72,4 @@ function handleFileChange(event: Event) {
 
 :::
 
-See the [full documentation](https://mrphilipp7.github.io/useCourier/) for the API reference and backend guides.
+See the [full documentation](https://mrphilipp7.github.io/headless-upload/) for the API reference and backend guides.
